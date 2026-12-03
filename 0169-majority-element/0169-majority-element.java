@@ -1,20 +1,18 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        int vote = 1, candidate = nums[0], index = 1;
+        int vote = 1, candidate = nums[0];
 
-        while (index < nums.length) {
-            if (nums[index] == candidate) {
+        for (int i = 1; i < nums.length; i++) {
+            if (nums[i] == candidate) {
                 vote++;
             } else {
                 vote--;
-            }
 
-            if (vote == 0) {
-                vote++;
-                candidate = nums[index];
+                if (vote == 0) {
+                    vote = 1;
+                    candidate = nums[i];
+                }
             }
-
-            index++;
 
             if (vote > nums.length/2) return candidate;
         }
