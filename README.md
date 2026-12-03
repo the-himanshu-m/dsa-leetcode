@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0051-n-queens](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0066-plus-one) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0042-trapping-rain-water](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0118-pascals-triangle) |
 | [0131-palindrome-partitioning](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0152-maximum-product-subarray) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0860-lemonade-change) |
