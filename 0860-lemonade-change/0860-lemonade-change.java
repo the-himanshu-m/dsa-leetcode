@@ -1,24 +1,24 @@
 class Solution {
     public boolean lemonadeChange(int[] bills) {
 
-        int five = 0, ten = 0;
+        int fives = 0, tens = 0;
 
-        for (int num : bills) {
-            if (num == 5) {
-                five++;
-            } else if (num == 10) {
-                if (five > 0) {
-                    ten++;
-                    five--;
+        for (int bill : bills) {
+            if (bill == 5) {
+                fives++;
+            } else if (bill == 10) {
+                if (fives > 0) {
+                    fives--;
+                    tens++;
                 } else {
                     return false;
                 }
             } else {
-                if (ten > 0 && five > 0) {
-                    ten--;
-                    five--;
-                } else if (five >= 3) {
-                    five -= 3;
+                if (fives > 0 && tens > 0) {
+                    fives--;
+                    tens--;
+                } else if (fives >= 3) {
+                    fives -= 3;
                 } else {
                     return false;
                 }
