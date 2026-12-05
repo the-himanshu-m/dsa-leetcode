@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0283-move-zeroes](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0455-assign-cookies) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0131-palindrome-partitioning](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1025-divisor-game) |
 ## Hash Table
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0217-contains-duplicate](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0645-set-mismatch) |
@@ -242,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0011-container-with-most-water](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0860-lemonade-change) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/2139-minimum-moves-to-reach-target-score) |
