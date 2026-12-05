@@ -1,34 +1,26 @@
 class Solution {
     public int[][] insert(int[][] nums, int[] insert) {
+        int i = 0, n = nums.length;
+        List<int[]> ans = new ArrayList<>();
 
-        int first = insert[0];
-        int sec = insert[1];
-
-        if (nums.length == 0) return new int[][]{{first, sec}};
-
-        int i = 0;
-
-        ArrayList<int[]> ans = new ArrayList<>();
-
-        while (i < nums.length && nums[i][1] < first) {
-            ans.add(new int[] {nums[i][0], nums[i][1]});
+        while (i < n && insert[0] > nums[i][1]) {
+            ans.add(nums[i]);
             i++;
         }
 
-        while (i < nums.length && nums[i][0] <= sec) {
-            first = Math.min(nums[i][0], first);
-            sec = Math.max(nums[i][1], sec);
+        int start = insert[0], end = insert[1];
+        while (i < n && nums[i][0] <= end) {
+            start = Math.min(nums[i][0], start);
+            end = Math.max(nums[i][1], end);
+            i++;
+        }
+        ans.add(new int[]{start, end});
 
+        while (i < n) {
+            ans.add(nums[i]);
             i++;
         }
 
-        ans.add(new int[] {first, sec});
-
-        while (i < nums.length) {
-            ans.add(new int[] {nums[i][0], nums[i][1]});
-            i++;
-        }
-
-       return ans.toArray(new int[ans.size()][]);
+        return ans.toArray(new int[ans.size()][]);
     }
 }
