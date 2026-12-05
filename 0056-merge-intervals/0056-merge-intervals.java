@@ -9,10 +9,11 @@ class Solution {
 
         int first = nums[0][0], second = nums[0][1];
         for (int i = 1; i < nums.length; i++) {
-            if (second >= nums[i][0]) {
+            if (nums[i][0] <= second) {
                 second = Math.max(second, nums[i][1]);
             } else {
                 ans.add(new int[] {first, second});
+
                 first = nums[i][0];
                 second = nums[i][1];
             }
