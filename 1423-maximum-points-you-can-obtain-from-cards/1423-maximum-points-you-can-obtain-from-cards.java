@@ -5,17 +5,15 @@ class Solution {
             leftSum += nums[i];
         }
 
-        int maxSum = leftSum, rightIndex = nums.length - 1;
-        int rightSum = 0;
-
+        int sum = leftSum, max = leftSum;
+        int rightIndex = nums.length - 1;
         for (int i = k - 1; i >= 0; i--) {
-            leftSum -= nums[i];
-            rightSum += nums[rightIndex];
-            rightIndex--;
+            sum += nums[rightIndex--];
+            sum -= nums[i];
 
-            maxSum = Math.max(maxSum, leftSum + rightSum);
+            max = Math.max(max, sum);
         }
 
-        return maxSum;
+        return max;
     }
 }
