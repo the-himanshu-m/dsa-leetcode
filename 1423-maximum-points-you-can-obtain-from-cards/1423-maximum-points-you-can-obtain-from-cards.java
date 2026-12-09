@@ -1,11 +1,11 @@
 class Solution {
     public int maxScore(int[] nums, int k) {
-        int leftSum = 0;
+        int sum = 0;
         for (int i = 0; i < k; i++) {
-            leftSum += nums[i];
+            sum += nums[i];
         }
 
-        int sum = leftSum, max = leftSum;
+        int max = sum;
         int rightIndex = nums.length - 1;
         for (int i = k - 1; i >= 0; i--) {
             sum += nums[rightIndex--];
