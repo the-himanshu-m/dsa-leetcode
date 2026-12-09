@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0744-find-smallest-letter-greater-than-target](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0860-lemonade-change](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0875-koko-eating-bananas) |
+| [0904-fruit-into-baskets](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0645-set-mismatch) |
+| [0904-fruit-into-baskets](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0904-fruit-into-baskets) |
 | [3731-find-missing-elements](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0904-fruit-into-baskets](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Interactive
