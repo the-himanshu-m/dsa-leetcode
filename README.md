@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0410-split-array-largest-sum](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1025-divisor-game](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1025-divisor-game) |
 ## Hash Table
 |  |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0410-split-array-largest-sum](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0455-assign-cookies) |
+| [0678-valid-parenthesis-string](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0860-lemonade-change) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/2139-minimum-moves-to-reach-target-score) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
+| [0678-valid-parenthesis-string](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0079-word-search](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0131-palindrome-partitioning) |
 | [0412-fizz-buzz](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0412-fizz-buzz) |
+| [0678-valid-parenthesis-string](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Pigeonhole Principle
@@ -475,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0020-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/the-himanshu-m/dsa-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
