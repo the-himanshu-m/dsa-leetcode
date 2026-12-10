@@ -10,7 +10,7 @@ class Solution {
             hash[index]++;
             maxFreq = Math.max(maxFreq, hash[index]);
 
-            while ((right - left + 1) - maxFreq > k) {
+            if ((right - left + 1) - maxFreq > k) {
                 int decrease = s.charAt(left) - 'A';
                 hash[decrease]--;
                 left++;
