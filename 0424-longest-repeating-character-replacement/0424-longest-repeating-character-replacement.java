@@ -15,9 +15,9 @@ class Solution {
                 hash[decrease]--;
                 left++;
 
-                // for (int i = 0; i < hash.length; i++) {
-                //     maxFreq = Math.max(maxFreq, hash[i]);
-                // }
+                for (int i = 0; i < hash.length; i++) {
+                    maxFreq = Math.max(maxFreq, hash[i]);
+                }
             }
 
             maxLength = Math.max(maxLength, right - left + 1);
