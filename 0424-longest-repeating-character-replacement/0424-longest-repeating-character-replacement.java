@@ -11,13 +11,8 @@ class Solution {
             maxFreq = Math.max(maxFreq, hash[index]);
 
             if ((right - left + 1) - maxFreq > k) {
-                int decrease = s.charAt(left) - 'A';
-                hash[decrease]--;
+                hash[s.charAt(left) - 'A']--;
                 left++;
-
-                // for (int i = 0; i < hash.length; i++) {
-                //     maxFreq = Math.max(maxFreq, hash[i]);
-                // }
             }
 
             maxLength = Math.max(maxLength, right - left + 1);
