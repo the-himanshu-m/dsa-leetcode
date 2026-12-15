@@ -6,7 +6,7 @@ class Solution {
 
         for (int i = 0; i < n; i++) {
             hash[s.charAt(i) - 'a'] = i;
-            count += (1 + Math.min(hash[0], Math.min(hash[1], hash[2])));
+            count += 1 + Math.min(hash[0], Math.min(hash[1], hash[2]));
         }
 
         return count;
