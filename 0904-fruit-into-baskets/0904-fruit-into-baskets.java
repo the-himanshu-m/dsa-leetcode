@@ -1,28 +1,21 @@
 class Solution {
     public int totalFruit(int[] nums) {
-        int max = 0, length = 0;
+        int max = 0;
         HashMap<Integer, Integer> map = new HashMap<>();
 
-        int left = 0, right = 0;
-        while (right < nums.length) {
-            int num = nums[right];
-            map.put(num, map.getOrDefault(num, 0) + 1);
+        int left = 0;
+        for (int right = 0; right < nums.length; right++) {
+            map.put(nums[right], map.getOrDefault(nums[right], 0) + 1);
 
             while (map.size() > 2) {
-                int remove = nums[left];
-                map.put(remove, map.get(remove) - 1);
-
-                if (map.get(remove) == 0) {
-                    map.remove(remove);
+                map.put(nums[left], map.getOrDefault(nums[left], 1) - 1);
+                if (map.get(nums[left]) == 0) {
+                    map.remove(nums[left]);
                 }
-
                 left++;
             }
 
-            
-            length = right - left + 1;
-            max = Math.max(max, length);
-            right++;
+            max = Math.max(max, right - left + 1);
         }
 
         return max;
